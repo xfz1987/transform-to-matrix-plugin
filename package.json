@@ -1,0 +1,36 @@
+{
+  "name": "postcss-transform-to-matrix",
+  "version": "1.0.0",
+  "description": "A PostCSS plugin that converts CSS transform properties to matrix3d format",
+  "main": "index.js",
+  "scripts": {
+    "test": "node example/test.js",
+    "example": "node example/test.js"
+  },
+  "keywords": [
+    "postcss",
+    "postcss-plugin",
+    "css",
+    "transform",
+    "matrix",
+    "matrix3d",
+    "css-transform",
+    "transform-matrix"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "postcss": "^8.5.6",
+    "postcss-value-parser": "^4.2.0"
+  },
+  "peerDependencies": {
+    "postcss": "^8.0.0"
+  },
+  "files": [
+    "index.js",
+    "lib/"
+  ],
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}

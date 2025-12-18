@@ -1,0 +1,70 @@
+/* 示例输入 CSS */
+
+/* 基础 translate */
+.translate {
+  transform: translate(100px, 50px);
+}
+
+/* 基础 rotate */
+.rotate {
+  transform: rotate(45deg);
+}
+
+/* 基础 scale */
+.scale {
+  transform: scale(1.5, 2);
+}
+
+/* 基础 skew */
+.skew {
+  transform: skew(10deg, 20deg);
+}
+
+/* 3D transforms */
+.translate3d {
+  transform: translate3d(10px, 20px, 30px);
+}
+
+.rotate3d {
+  transform: rotate3d(1, 1, 1, 45deg);
+}
+
+.rotateX {
+  transform: rotateX(30deg);
+}
+
+.rotateY {
+  transform: rotateY(60deg);
+}
+
+/* 组合 transforms */
+.combined {
+  transform: matrix3d(1.06066, 1.06066, 0, 0, -1.06066, 1.06066, 0, 0, 0, 0, 1, 0, 53.033009, 159.099026, 0, 1);
+}
+
+.combined-3d {
+  transform: matrix3d(0.707107, 0, -1.414214, 0, 0, 1, 0, 0, 0.707107, 0, 1.414214, 0, 70.710678, 0, -141.421356, 1);
+}
+
+/* 复杂组合 */
+.complex {
+  transform: perspective(500px) translate3d(10px, 20px, 30px) rotateX(30deg) rotateY(45deg) scale3d(1.2, 1.5, 1);
+}
+
+/* Perspective */
+.perspective {
+  transform: perspective(1000px);
+}
+
+/* 多个元素 */
+.box-1 {
+  transform: translateX(50px) rotate(30deg);
+}
+
+.box-2 {
+  transform: scale(2) translateY(100px);
+}
+
+.box-3 {
+  transform: skewX(15deg) translateZ(20px);
+}
